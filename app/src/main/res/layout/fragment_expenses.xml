@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/expenses_fragment_root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_panel"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <Button
+        android:id="@+id/add_expense_button"
+        style="@style/PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/add_expense_button_text" />
+
+    <TextView
+        android:id="@+id/expense_list_hint_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/expense_list_hint_text"
+        android:textColor="@color/app_text_secondary"
+        android:textSize="13sp" />
+
+    <ListView
+        android:id="@+id/expense_summary_list_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="1" />
+</LinearLayout>

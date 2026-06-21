@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BTrip</string>
+
+    <string name="main_screen_logo_text">✈️</string>
+    <string name="main_screen_title">BTrip</string>
+    <string name="main_screen_welcome_text">Добре дошъл</string>
+    <string name="main_screen_subtitle">Организирай пътувания, участници, разходи и задължения на едно място.</string>
+    <string name="create_trip_button_text">➕ Ново пътуване</string>
+    <string name="trip_list_empty_text">Все още няма създадени пътувания.</string>
+
+    <string name="create_trip_screen_title">Ново пътуване</string>
+    <string name="create_trip_screen_subtitle">Въведи основната информация за пътуването.</string>
+    <string name="trip_title_input_hint">Име на пътуването</string>
+    <string name="trip_destination_input_hint">Дестинация</string>
+    <string name="trip_start_date_input_hint">Начална дата, например 2026-07-10</string>
+    <string name="trip_end_date_input_hint">Крайна дата, например 2026-07-13</string>
+    <string name="trip_description_input_hint">Описание или бележка</string>
+    <string name="save_trip_button_text">Запази пътуването</string>
+    <string name="trip_title_required_error">Въведи име на пътуването.</string>
+    <string name="trip_destination_required_error">Въведи дестинация.</string>
+    <string name="trip_start_date_required_error">Въведи начална дата.</string>
+    <string name="trip_end_date_required_error">Въведи крайна дата.</string>
+    <string name="trip_date_order_error">Крайната дата не може да бъде преди началната дата.</string>
+    <string name="trip_created_message">Пътуването е създадено.</string>
+
+    <string name="create_participant_screen_title">Нов участник</string>
+    <string name="create_participant_screen_subtitle">Добави човек към текущото пътуване.</string>
+    <string name="participant_display_name_input_hint">Име на участника</string>
+    <string name="participant_currency_label_text">Предпочитана валута</string>
+    <string name="guest_participant_checkbox_text">Guest участник</string>
+    <string name="save_participant_button_text">Запази участника</string>
+    <string name="participant_display_name_required_error">Въведи име на участника.</string>
+    <string name="participant_created_message">Участникът е добавен.</string>
+
+    <string name="participants_tab_button_text">👥 Участници</string>
+    <string name="add_participant_button_text">Добави участник</string>
+    <string name="expenses_tab_button_text">💶 Разходи</string>
+    <string name="debts_tab_button_text">✅ Задължения</string>
+    <string name="statistics_tab_button_text">📊 Статистика</string>
+    <string name="exchange_rate_loading_text">Зареждане на курс EUR към USD...</string>
+    <string name="exchange_rate_unavailable_text">Курсът още не е наличен.</string>
+    <string name="exchange_rate_loaded_text">API курс: 1 EUR = %1$s USD</string>
+    <string name="exchange_rate_error_text">API курсът не е зареден: %1$s</string>
+    <string name="exchange_rate_saved_text">Последен курс: 1 EUR = %1$s USD</string>
+    <string name="trip_participant_count_text">👥 Участници: %1$d</string>
+    <string name="trip_summary_text">💶 Общо: %1$s EUR · Разходи: %2$d · Непокрити: %3$s EUR</string>
+    <string name="unknown_trip_title">Непознато пътуване</string>
+    <string name="settle_debt_hint_text">Натисни задължение, за да го маркираш като покрито.</string>
+    <string name="settle_debt_dialog_title">Покриване на задължение</string>
+    <string name="settle_debt_dialog_message">Сигурен ли си, че това задължение е платено?</string>
+    <string name="settle_debt_confirm_button_text">Маркирай</string>
+    <string name="allocation_settled_message">Задължението е маркирано като покрито.</string>
+    <string name="open_debts_button_text">Непокрити</string>
+    <string name="settled_debts_button_text">Покрити</string>
+    <string name="open_debt_total_text">Общо остава за покриване: %1$s EUR</string>
+    <string name="open_debt_empty_text">Няма непокрити задължения.</string>
+    <string name="settled_debt_empty_text">Няма покрити задължения.</string>
+
+    <string name="create_expense_screen_title">Нов разход</string>
+    <string name="create_expense_screen_subtitle">Разходът се записва като реално плащане, а дълговете се създават отделно.</string>
+    <string name="edit_expense_screen_title">Редакция на разход</string>
+    <string name="edit_expense_screen_subtitle">Промените обновяват разхода и свързаните задължения.</string>
+    <string name="expense_payer_label_text">Платец</string>
+    <string name="expense_category_label_text">Категория</string>
+    <string name="expense_payment_method_label_text">Метод на плащане</string>
+    <string name="custom_expense_category_label_text">Нова категория за всички пътувания</string>
+    <string name="custom_expense_category_input_hint">Например: Сувенири</string>
+    <string name="add_custom_expense_category_button_text">Добави категория</string>
+    <string name="custom_expense_category_required_error">Въведи име на категория.</string>
+    <string name="custom_expense_category_created_message">Категорията е добавена.</string>
+    <string name="custom_expense_category_updated_message">Категорията е обновена.</string>
+    <string name="custom_expense_category_deleted_message">Категорията е изтрита от глобалния списък.</string>
+    <string name="custom_expense_category_duplicate_error">Категория с това име вече съществува.</string>
+    <string name="edit_custom_expense_category_button_text">Редактирай избраната</string>
+    <string name="delete_custom_expense_category_button_text">Изтрий избраната</string>
+    <string name="custom_expense_category_not_editable_message">Избери custom категория от глобалния списък.</string>
+    <string name="delete_custom_expense_category_dialog_title">Изтриване на категория</string>
+    <string name="delete_custom_expense_category_dialog_message">Сигурен ли си, че искаш да изтриеш тази custom категория от глобалния списък?</string>
+    <string name="expense_description_input_hint">Описание на разхода</string>
+    <string name="expense_amount_input_hint">Сума</string>
+    <string name="expense_currency_label_text">Валута на плащането</string>
+    <string name="exchange_rate_to_euro_input_hint">Курс към EUR</string>
+    <string name="save_expense_button_text">Запази разхода</string>
+    <string name="update_expense_button_text">Обнови разхода</string>
+    <string name="add_expense_button_text">Добави разход</string>
+    <string name="expense_list_hint_text">Натисни разход за редакция. Задръж върху разход за изтриване.</string>
+    <string name="expense_list_empty_action_text">Все още няма разходи. Натисни „Добави разход“, за да запишеш първото плащане.</string>
+    <string name="delete_expense_dialog_title">Изтриване на разход</string>
+    <string name="delete_expense_dialog_message">Сигурен ли си, че искаш да изтриеш този разход и свързаните задължения?</string>
+    <string name="delete_expense_confirm_button_text">Изтрий</string>
+    <string name="cancel_button_text">Отказ</string>
+    <string name="expense_description_required_error">Въведи описание на разхода.</string>
+    <string name="expense_amount_required_error">Въведи валидна сума.</string>
+    <string name="exchange_rate_to_euro_required_error">Въведи валиден курс към EUR.</string>
+    <string name="expense_requires_participant_message">Първо добави поне един участник.</string>
+    <string name="expense_created_message">Разходът е добавен.</string>
+    <string name="expense_updated_message">Разходът е обновен.</string>
+    <string name="expense_deleted_message">Разходът е изтрит.</string>
+    <string name="expense_share_with_label_text">Сподели с</string>
+    <string name="expense_share_with_hint_text">Избери участниците, които участват в разхода. Ако никой не е избран, разходът остава само за платеца.</string>
+    <string name="expense_share_with_empty_text">Няма други участници за споделяне.</string>
+    <string name="participant_list_empty_action_text">Все още няма участници. Добави поне един участник, за да можеш да записваш разходи.</string>
+    <string name="back_navigation_button_text">← Назад</string>
+    <string name="back_navigation_button_description">Връщане към предишния екран</string>
+
+    <string name="statistics_title_text">📊 Статистика</string>
+    <string name="statistics_subtitle_text">Следи проценти по категории или разпределение по участници.</string>
+    <string name="statistics_category_label_text">Категория</string>
+    <string name="statistics_all_categories_text">Всички категории</string>
+    <string name="statistics_payment_method_label_text">Метод на плащане</string>
+    <string name="statistics_all_payment_methods_text">Всички методи</string>
+    <string name="statistics_participant_label_text">Участник</string>
+    <string name="statistics_all_participants_text">Всички участници</string>
+    <string name="statistics_category_mode_button_text">📂 Категории</string>
+    <string name="statistics_people_mode_button_text">👥 Хора</string>
+    <string name="statistics_paid_mode_button_text">💳 Платено</string>
+    <string name="statistics_share_mode_button_text">👥 Дялове</string>
+    <string name="statistics_paid_total_text">Общо платено: %1$s EUR</string>
+    <string name="statistics_share_total_text">Общо разпределено: %1$s EUR</string>
+    <string name="statistics_category_total_text">Общо по категории: %1$s EUR</string>
+    <string name="statistics_participant_category_total_text">Общо за избрания участник: %1$s EUR</string>
+    <string name="statistics_empty_text">Няма данни за избрания филтър. Добави разходи или смени категория, участник или метод на плащане.</string>
+</resources>
