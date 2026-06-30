@@ -10,9 +10,7 @@ import java.util.List;
 
 import bg.f113493.travelexpenses.model.ExpenseAllocation;
 
-/**
- * Handles SQLite operations related to debt allocations.
- */
+
 public class DebtRepository extends BaseTravelExpensesRepository {
 
     public DebtRepository(Context context) {

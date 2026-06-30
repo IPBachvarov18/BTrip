@@ -1,8 +1,6 @@
 package bg.f113493.travelexpenses.model;
 
-/**
- * Represents one expense category that can be selected for expenses and statistics.
- */
+
 public class ExpenseCategoryOption {
     private final long id;
     private final String code;

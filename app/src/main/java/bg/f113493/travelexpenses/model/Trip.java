@@ -1,8 +1,6 @@
 package bg.f113493.travelexpenses.model;
 
-/**
- * Represents one travel group where participants can record and split expenses.
- */
+
 public class Trip {
     private final long id;
     private final String title;

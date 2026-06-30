@@ -7,9 +7,7 @@ import java.util.List;
 
 import bg.f113493.travelexpenses.data.ExpenseAllocationRecord;
 
-/**
- * Calculates how one expense is split between selected participants.
- */
+
 public class ExpenseAllocationCalculator {
 
     public List<ExpenseAllocationRecord> calculateSelectedParticipantAllocations(

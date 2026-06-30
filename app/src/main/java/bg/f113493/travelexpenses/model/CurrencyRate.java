@@ -2,9 +2,7 @@ package bg.f113493.travelexpenses.model;
 
 import java.math.BigDecimal;
 
-/**
- * Stores an exchange rate downloaded from the remote currency API.
- */
+
 public class CurrencyRate {
     private final String baseCurrencyCode;
     private final String targetCurrencyCode;

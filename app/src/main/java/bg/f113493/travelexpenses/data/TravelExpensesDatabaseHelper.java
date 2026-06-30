@@ -4,9 +4,7 @@ import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 
-/**
- * Creates and upgrades the local SQLite database for the travel expenses MVP.
- */
+
 public class TravelExpensesDatabaseHelper extends SQLiteOpenHelper {
     private static final String DATABASE_NAME = "travel_expenses_f113493.db";
     private static final int DATABASE_VERSION = 3;

@@ -1,8 +1,6 @@
 package bg.f113493.travelexpenses.model;
 
-/**
- * Represents a person participating in a specific trip.
- */
+
 public class TripParticipant {
     private final long id;
     private final long tripId;

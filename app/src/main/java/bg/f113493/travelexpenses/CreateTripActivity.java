@@ -13,9 +13,7 @@ import java.util.Locale;
 
 import bg.f113493.travelexpenses.data.TripRepository;
 
-/**
- * Collects trip data from the user and stores a new trip in SQLite.
- */
+
 public class CreateTripActivity extends Activity {
     private TripRepository tripRepository;
     private EditText tripTitleInput;

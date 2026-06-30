@@ -9,9 +9,7 @@ import java.math.BigDecimal;
 
 import bg.f113493.travelexpenses.model.CurrencyRate;
 
-/**
- * Handles SQLite operations related to downloaded currency rates.
- */
+
 public class CurrencyRateRepository extends BaseTravelExpensesRepository {
 
     public CurrencyRateRepository(Context context) {

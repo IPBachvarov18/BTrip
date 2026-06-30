@@ -15,9 +15,7 @@ import java.util.List;
 import bg.f113493.travelexpenses.data.TripRepository;
 import bg.f113493.travelexpenses.model.Trip;
 
-/**
- * Shows all locally stored trips and opens the details screen through an Intent.
- */
+
 public class MainActivity extends Activity {
     private TripRepository tripRepository;
     private ArrayAdapter<String> tripListAdapter;

@@ -3,9 +3,7 @@ package bg.f113493.travelexpenses.model;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
-/**
- * Represents one expense category's total amount and percentage share.
- */
+
 public class CategorySpendingStatistic {
     private final String categoryName;
     private final BigDecimal amount;

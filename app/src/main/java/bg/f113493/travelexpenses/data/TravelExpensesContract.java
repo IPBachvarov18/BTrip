@@ -2,9 +2,7 @@ package bg.f113493.travelexpenses.data;
 
 import android.provider.BaseColumns;
 
-/**
- * Centralizes SQLite table and column names so database queries stay consistent.
- */
+
 public final class TravelExpensesContract {
     private TravelExpensesContract() {
     }

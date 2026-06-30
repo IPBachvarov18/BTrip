@@ -27,9 +27,7 @@ import bg.f113493.travelexpenses.model.TripParticipant;
 import bg.f113493.travelexpenses.service.ExpenseCategoryService;
 import bg.f113493.travelexpenses.service.ExpenseService;
 
-/**
- * Collects expense data and creates or updates selected debt allocations in EUR.
- */
+
 public class CreateExpenseActivity extends Activity {
     public static final String EXTRA_TRIP_ID = "bg.f113493.travelexpenses.EXTRA_TRIP_ID";
     public static final String EXTRA_EXPENSE_ID = "bg.f113493.travelexpenses.EXTRA_EXPENSE_ID";

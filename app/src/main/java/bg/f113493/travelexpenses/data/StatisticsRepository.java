@@ -12,9 +12,7 @@ import java.util.List;
 import bg.f113493.travelexpenses.model.CategorySpendingStatistic;
 import bg.f113493.travelexpenses.model.ParticipantCategoryStatistic;
 
-/**
- * Handles SQLite aggregate queries used by the statistics screen.
- */
+
 public class StatisticsRepository extends BaseTravelExpensesRepository {
 
     public StatisticsRepository(Context context) {

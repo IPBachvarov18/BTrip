@@ -29,9 +29,6 @@ import bg.f113493.travelexpenses.ui.ExpensesFragment;
 import bg.f113493.travelexpenses.ui.ParticipantsFragment;
 import bg.f113493.travelexpenses.ui.StatisticsFragment;
 
-/**
- * Displays one trip and hosts fragments for expenses, participants, debts and statistics.
- */
 public class TripDetailsActivity extends Activity {
     public static final String EXTRA_TRIP_ID = "bg.f113493.travelexpenses.EXTRA_TRIP_ID";
 

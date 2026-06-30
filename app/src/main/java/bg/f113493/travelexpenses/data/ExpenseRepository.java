@@ -11,9 +11,7 @@ import java.util.List;
 
 import bg.f113493.travelexpenses.model.TripExpense;
 
-/**
- * Handles SQLite operations related to expenses and their stored allocations.
- */
+
 public class ExpenseRepository extends BaseTravelExpensesRepository {
 
     public ExpenseRepository(Context context) {

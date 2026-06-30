@@ -3,9 +3,7 @@ package bg.f113493.travelexpenses.model;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
-/**
- * Represents one participant's amount and percentage in a selected category.
- */
+
 public class ParticipantCategoryStatistic {
     private final long participantId;
     private final String participantDisplayName;

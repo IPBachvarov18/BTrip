@@ -2,9 +2,7 @@ package bg.f113493.travelexpenses.data;
 
 import java.math.BigDecimal;
 
-/**
- * Carries a calculated allocation amount before it is stored in SQLite.
- */
+
 public class ExpenseAllocationRecord {
     private final long debtorParticipantId;
     private final BigDecimal amount;

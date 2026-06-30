@@ -10,9 +10,7 @@ import java.util.List;
 
 import bg.f113493.travelexpenses.model.TripParticipant;
 
-/**
- * Handles SQLite operations related to trip participants.
- */
+
 public class ParticipantRepository extends BaseTravelExpensesRepository {
 
     public ParticipantRepository(Context context) {

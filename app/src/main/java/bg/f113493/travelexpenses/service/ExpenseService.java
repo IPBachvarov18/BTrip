@@ -9,9 +9,7 @@ import java.util.List;
 import bg.f113493.travelexpenses.data.ExpenseAllocationRecord;
 import bg.f113493.travelexpenses.data.ExpenseRepository;
 
-/**
- * Coordinates expense use cases before data is stored in SQLite.
- */
+
 public class ExpenseService {
     private static final String PRIMARY_CURRENCY_CODE = "EUR";
 

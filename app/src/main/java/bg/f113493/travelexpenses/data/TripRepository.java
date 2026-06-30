@@ -10,9 +10,7 @@ import java.util.List;
 
 import bg.f113493.travelexpenses.model.Trip;
 
-/**
- * Handles SQLite operations related to trips.
- */
+
 public class TripRepository extends BaseTravelExpensesRepository {
 
     public TripRepository(Context context) {

@@ -2,9 +2,6 @@ package bg.f113493.travelexpenses.model;
 
 import java.math.BigDecimal;
 
-/**
- * Represents one real payment made by a trip participant.
- */
 public class TripExpense {
     private final long id;
     private final long tripId;

@@ -10,9 +10,8 @@ import bg.f113493.travelexpenses.data.StatisticsRepository;
 import bg.f113493.travelexpenses.model.CategorySpendingStatistic;
 import bg.f113493.travelexpenses.model.ParticipantCategoryStatistic;
 
-/**
- * Coordinates statistics data and total calculations for the statistics screen.
- */
+
+
 public class StatisticsService {
     private final StatisticsRepository statisticsRepository;
 

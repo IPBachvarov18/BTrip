@@ -2,9 +2,7 @@ package bg.f113493.travelexpenses.model;
 
 import java.math.BigDecimal;
 
-/**
- * Represents the amount that one participant owes for a specific expense.
- */
+
 public class ExpenseAllocation {
     private final long id;
     private final long expenseId;

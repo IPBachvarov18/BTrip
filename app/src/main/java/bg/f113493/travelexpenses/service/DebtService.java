@@ -9,9 +9,7 @@ import java.util.List;
 import bg.f113493.travelexpenses.data.DebtRepository;
 import bg.f113493.travelexpenses.model.ExpenseAllocation;
 
-/**
- * Holds business rules for debt totals and settlement.
- */
+
 public class DebtService {
     private static final String SETTLED_NOTE = "Settled in the mobile app.";
 

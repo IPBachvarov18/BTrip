@@ -10,9 +10,7 @@ import java.util.List;
 
 import bg.f113493.travelexpenses.model.ExpenseCategoryOption;
 
-/**
- * Handles SQLite operations related to expense categories.
- */
+
 public class ExpenseCategoryRepository extends BaseTravelExpensesRepository {
 
     public ExpenseCategoryRepository(Context context) {

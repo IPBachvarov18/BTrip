@@ -11,9 +11,7 @@ import android.widget.Toast;
 
 import bg.f113493.travelexpenses.data.ParticipantRepository;
 
-/**
- * Collects participant data and stores it for the selected trip.
- */
+
 public class CreateParticipantActivity extends Activity {
     public static final String EXTRA_TRIP_ID = "bg.f113493.travelexpenses.EXTRA_TRIP_ID";
 

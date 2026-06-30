@@ -5,9 +5,7 @@ import android.content.Context;
 import bg.f113493.travelexpenses.data.ExpenseCategoryRepository;
 import bg.f113493.travelexpenses.model.ExpenseCategoryOption;
 
-/**
- * Holds validation and naming rules for custom expense categories.
- */
+
 public class ExpenseCategoryService {
     private static final String CUSTOM_CATEGORY_CODE_PREFIX = "CUSTOM_";
 

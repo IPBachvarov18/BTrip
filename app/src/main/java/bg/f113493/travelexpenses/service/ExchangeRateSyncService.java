@@ -16,9 +16,7 @@ import java.nio.charset.StandardCharsets;
 
 import bg.f113493.travelexpenses.data.CurrencyRateRepository;
 
-/**
- * Downloads an exchange rate on a worker thread and stores it in SQLite.
- */
+
 public class ExchangeRateSyncService extends Service {
     public static final String ACTION_EXCHANGE_RATE_UPDATED = "bg.f113493.travelexpenses.ACTION_EXCHANGE_RATE_UPDATED";
     public static final String EXTRA_SYNC_SUCCESSFUL = "extra_sync_successful";
