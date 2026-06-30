@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="supported_currency_codes">
+        <item>EUR</item>
+        <item>USD</item>
+        <item>GBP</item>
+    </string-array>
+
+    <string-array name="expense_category_names">
+        <item>Храна</item>
+        <item>Транспорт</item>
+        <item>Нощувки</item>
+        <item>Други</item>
+    </string-array>
+
+    <string-array name="expense_category_codes">
+        <item>FOOD</item>
+        <item>TRANSPORT</item>
+        <item>LODGING</item>
+        <item>OTHER</item>
+    </string-array>
+
+    <string-array name="payment_method_names">
+        <item>В брой</item>
+        <item>Кредитна карта</item>
+        <item>Дебитна карта</item>
+        <item>Банков превод</item>
+        <item>Друго</item>
+    </string-array>
+
+    <string-array name="payment_method_codes">
+        <item>CASH</item>
+        <item>CREDIT_CARD</item>
+        <item>DEBIT_CARD</item>
+        <item>BANK_TRANSFER</item>
+        <item>OTHER</item>
+    </string-array>
+</resources>
